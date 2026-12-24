@@ -1,0 +1,3 @@
+CREATE TABLE cafe_recovery.orders_restored
+CLONE cafe_recovery.orders
+FOR SYSTEM_TIME AS OF TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 5 MINUTE)

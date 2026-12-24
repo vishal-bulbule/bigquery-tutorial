@@ -1,0 +1,12 @@
+# resources created by BigQuery ep15 (time travel, snapshots, clones). <project-id> is a sandbox: teardown allowed.
+scratch dataset zz_val15 deleted 10:03 (off-camera validation: INSERT-from-self restore fails 'multiple snapshot read timestamps'; CLONE ... FOR SYSTEM_TIME AS OF works)
+bq-dataset cafe_recovery US
+bq-table cafe_recovery.orders US
+
+bq-table cafe_recovery.orders US
+
+bq-table cafe_recovery.orders_restored US
+bq-table cafe_recovery.orders_snap US
+removed failed-take snapshot orders_snap so the step can re-run 11:22
+bq-table cafe_recovery.orders_snap US
+bq-table cafe_recovery.orders_dev US

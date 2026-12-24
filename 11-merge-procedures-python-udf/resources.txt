@@ -1,0 +1,27 @@
+# resources created by BigQuery ep11 (MERGE, scripting, procedures, UDFs). <project-id> sandbox; teardown only after the final video
+bq-dataset cafe_elt US
+bq-table cafe_elt.orders_fact US (365,000 rows, partitioned by event_date)
+bq-table cafe_elt.orders_staging US
+bq-table cafe_elt.pipeline_audit US
+bq-routine cafe_elt.sp_upsert_orders
+bq-routine cafe_elt.order_tier
+bq-routine cafe_elt.normalize_order_tag (managed Python UDF, builds a container image on first call)
+bq-dataset cafe_elt US
+bq-table cafe_elt.orders_fact US
+bq-dataset cafe_elt US
+bq-table cafe_elt.orders_fact US
+bq-merge cafe_elt.orders_fact US
+bq-table cafe_elt.pipeline_audit US
+bq-dataset cafe_elt US
+bq-table cafe_elt.orders_fact US
+bq-merge cafe_elt.orders_fact US
+bq-table cafe_elt.pipeline_audit US
+bq-routine cafe_elt.sp_upsert_orders US
+bq-dataset cafe_elt US
+bq-table cafe_elt.orders_fact US
+bq-merge cafe_elt.orders_fact US
+bq-table cafe_elt.pipeline_audit US
+bq-routine cafe_elt.sp_upsert_orders US
+bq-routine cafe_elt.order_tier US
+bq-routine cafe_elt.order_tier US
+bq-routine cafe_elt.normalize_order_tag US

@@ -1,0 +1,5 @@
+defaultProject: <project-id>
+defaultLocation: US
+defaultDataset: cafe_df_stg
+defaultAssertionDataset: cafe_df_assertions
+dataformCoreVersion: 3.0.52

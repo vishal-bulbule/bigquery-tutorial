@@ -1,0 +1,1 @@
+SELECT * FROM `<project-id>.region-us`.INFORMATION_SCHEMA.BI_CAPACITIES

@@ -1,0 +1,10 @@
+config {
+  type: "table",
+  schema: "cafe_df_stg",
+  assertions: {
+    nonNull: ["order_id", "store_city"],
+    rowConditions: ["amount_usd >= 0"]
+  }
+}
+SELECT order_id, store_city, order_ts, amount_usd
+FROM ${ref("orders_raw")}

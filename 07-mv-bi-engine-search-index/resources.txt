@@ -1,0 +1,12 @@
+# resources created by BigQuery ep07 (MV, BI Engine, search index). <project-id> sandbox; teardown only after the final video
+bq-dataset cafe_accel US
+bq-table cafe_accel.wiki_logs US (~13 GiB, partitioned by day)
+bq-mv cafe_accel.mv_hourly_wiki US
+bq-search-index cafe_accel.idx_wiki_logs
+bi-engine-capacity <project-id> region-us 2 GiB -> MUST be 0 at the end (set on camera; check INFORMATION_SCHEMA.BI_CAPACITIES)
+bq-dataset cafe_accel US
+bq-table cafe_accel.wiki_logs US
+bq-mv cafe_accel.mv_hourly_wiki US
+bi-engine-capacity <project-id> region-us 2 GiB
+bi-engine-capacity <project-id> region-us 0 GiB
+bq-search-index cafe_accel.idx_wiki_logs

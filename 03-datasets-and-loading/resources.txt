@@ -1,0 +1,16 @@
+# resources created by BigQuery ep03 (datasets, tables and six ways to load). <project-id> sandbox; teardown only after the final video
+bq-dataset cafe_load US
+gcs-bucket gs://<project-id>-bq-ep03-load US (3 tiny files)
+bq-table cafe_load.orders_parquet US
+bq-table cafe_load.raw_events US
+bq-table cafe_load.orders_csv US (only if the strict load is allowed to partly succeed: it should FAIL, so none)
+bq-table cafe_load.orders_csv_raw US
+bq-dataset cafe_load US
+bq-table cafe_load.orders_parquet US
+bq-table cafe_load.orders_parquet US
+bq-dataset cafe_load US
+bq-table cafe_load.orders_parquet US
+bq-table cafe_load.raw_events US
+bq-table cafe_load.orders_csv_raw US
+bq-table cafe_load.orders_csv_raw US
+bq-table cafe_load.orders_csv_raw US

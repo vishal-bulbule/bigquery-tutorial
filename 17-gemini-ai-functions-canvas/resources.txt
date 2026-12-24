@@ -1,0 +1,4 @@
+bq-dataset _prep_bq17 US  (hidden, off-camera SQL validation 2026-11-20; teardown with Vishal's OK)
+  -> removed 2026-11-20 00:33 by the ep16/17 chat before recording (would show on camera; own scratch, regenerable from the SQL files)
+bq-dataset cafe_genai US
+bq-table cafe_genai.customer_feedback US

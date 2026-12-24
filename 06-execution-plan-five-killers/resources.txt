@@ -1,0 +1,8 @@
+# resources created by BigQuery ep06 (execution plan, five killers). <project-id> sandbox; teardown only after the final video
+bq-dataset cafe_opt US
+bq-table cafe_opt.posts_part US (~16 GiB copy of the public Stack Overflow questions)
+bq-dataset cafe_opt US
+bq-dataset cafe_opt US
+bq-table cafe_opt.posts_part US
+bq-dataset cafe_opt US
+bq-table cafe_opt.posts_part US

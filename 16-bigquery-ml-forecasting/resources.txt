@@ -1,0 +1,5 @@
+bq-dataset _prep_bq16 US  (hidden, off-camera SQL validation 2026-11-20; teardown with Vishal's OK)
+  -> removed 2026-11-20 00:33 by the ep16/17 chat before recording (would show on camera; own scratch, regenerable from the SQL files)
+bq-dataset cafe_ml US
+bq-table cafe_ml.daily_cold_brew US
+bq-model cafe_ml.cold_brew_arima US

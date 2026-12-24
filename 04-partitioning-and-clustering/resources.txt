@@ -1,0 +1,15 @@
+# resources created by BigQuery ep04 (partitioning and clustering). Teardown allowed (<project-id> is a sandbox).
+scratch dataset zz_val04 deleted 09:51 (off-camera validation only)
+bq-dataset cafe_perf US
+bq-table cafe_perf.t1_raw US
+bq-table cafe_perf.t2_part US
+bq-table cafe_perf.t3_clust US
+bq-table cafe_perf.t4_part_clust US
+bq-table cafe_perf.t1_raw US
+bq-table cafe_perf.t2_part US
+bq-table cafe_perf.t3_clust US
+bq-table cafe_perf.t4_part_clust US
+bq-table cafe_perf.t1_raw US
+bq-table cafe_perf.t2_part US
+bq-table cafe_perf.t3_clust US
+bq-table cafe_perf.t4_part_clust US

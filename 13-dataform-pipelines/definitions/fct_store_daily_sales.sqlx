@@ -1,0 +1,9 @@
+config {
+  type: "table",
+  schema: "cafe_df_mart",
+  dependOnDependencyAssertions: true
+}
+SELECT DATE(order_ts) AS sale_date, store_city,
+  COUNT(*) AS orders, ROUND(SUM(amount_usd), 2) AS revenue_usd
+FROM ${ref("stg_cafe_orders")}
+GROUP BY 1, 2

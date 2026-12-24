@@ -1,0 +1,6 @@
+SELECT TIMESTAMP_TRUNC(datehour, DAY) AS day, wiki, SUM(views) AS daily_views
+FROM cafe_accel.wiki_logs
+WHERE datehour >= '2023-05-15' AND datehour < '2023-05-17'
+  AND wiki IN ('en', 'hi', 'ja')
+GROUP BY day, wiki
+ORDER BY daily_views DESC

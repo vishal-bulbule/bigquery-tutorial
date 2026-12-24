@@ -1,0 +1,9 @@
+WITH users_posts AS (
+  SELECT * FROM `bigquery-public-data.stackoverflow.comments` AS c
+  JOIN `bigquery-public-data.stackoverflow.users` AS u ON c.user_id = u.id
+)
+SELECT user_id, ANY_VALUE(display_name) AS display_name, ANY_VALUE(reputation) AS reputation, COUNT(text) AS comments_count
+FROM users_posts
+GROUP BY user_id
+ORDER BY comments_count DESC
+LIMIT 20

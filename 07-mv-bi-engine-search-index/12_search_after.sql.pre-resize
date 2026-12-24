@@ -1,0 +1,3 @@
+SELECT datehour, wiki, title, trace_log
+FROM cafe_accel.wiki_logs
+WHERE SEARCH(wiki_logs, '`trace-9812-tt`')

@@ -1,0 +1,15 @@
+bq-dataset cafe_arch US
+bq-table cafe_arch.orders US
+bq-table cafe_arch.branches US
+bq-dataset cafe_arch US
+bq-table cafe_arch.orders US
+bq-dataset cafe_slots US
+bq-table cafe_slots.orders US
+bq-table cafe_slots.branches US
+bq-table cafe_slots.orders US
+bq-table cafe_slots.branches US
+bq-table cafe_slots.orders US
+bq-table cafe_slots.branches US
+bq-table cafe_slots.orders US
+bq-table cafe_slots.branches US
+2026-11-20 13:31 deleted empty dataset <project-id>:cafe_arch (failed BQ ep02 take leftover; sandbox rule)

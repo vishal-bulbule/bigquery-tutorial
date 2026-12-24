@@ -1,0 +1,5 @@
+bq-dataset cafe_analytics US
+bq-table cafe_analytics.orders US
+bq-table cafe_analytics.orders US
+bq-table cafe_analytics.orders US
+bq-view cafe_analytics.v_top_items US

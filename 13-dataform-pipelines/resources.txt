@@ -1,0 +1,22 @@
+iam-sa cafe-dataform-runner@<project-id> (created by Vishal 2026-11-20 ~08:30, off camera; roles bigquery.dataEditor + bigquery.jobUser; Dataform agent has serviceAccountUser + tokenCreator on it)
+dataform-repo zz-explore-13 us-central1
+dataform-repo zz-explore-13 us-central1 (scratch, UI exploration 2026-11-20 ~08:35; remove after exploration — must not appear on camera)
+dataform-workspace zz-explore-13/dev us-central1
+bq-dataset zz_explore13_raw US (scratch for Dataform UI exploration; remove after)
+datasets zz_explore13_stg / zz_explore13_mart / dataform_assertions may be created by the exploration run (remove after)
+  -> zz-explore-13 repo + zz_explore13_* datasets + dataform_assertions removed 08:43 after UI exploration (own scratch; must not show on camera)
+bq-dataset cafe_df_raw US
+bq-table cafe_df_raw.orders_raw US
+dataform-repo cafe-dataform-repo us-central1
+dataform-workspace cafe-dataform-repo/dev us-central1
+
+
+
+
+
+bq-dataset cafe_df_stg US (created by Dataform run)
+bq-dataset cafe_df_mart US (created by Dataform run)
+bq-dataset cafe_df_assertions US (created by Dataform run)
+
+
+iam-binding cafe-dataform-runner: bigquery.dataEditor + bigquery.jobUser <project-id>
